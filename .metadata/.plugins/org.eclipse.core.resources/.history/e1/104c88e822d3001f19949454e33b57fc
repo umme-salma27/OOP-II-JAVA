@@ -1,0 +1,11 @@
+package calculation;
+
+public class Circle {
+   int r=5;
+   double area=3.1416*r*r;
+   void Display()
+   {
+	   System.out.println("Area of a Circle :"+area);  
+   }
+   
+}

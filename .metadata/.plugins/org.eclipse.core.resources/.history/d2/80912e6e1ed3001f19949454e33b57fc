@@ -1,0 +1,10 @@
+package calculation;
+
+public class Triangle {
+	int b=5,h=10;
+	   double area=1/2*(b*h);
+	   void Display()
+	   {
+		   System.out.println("Area of a Triangle :"+area);  
+	   }
+}

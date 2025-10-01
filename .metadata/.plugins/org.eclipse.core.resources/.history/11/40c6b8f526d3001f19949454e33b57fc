@@ -1,0 +1,11 @@
+package calculation;
+import java.util.Scanner;
+public class Rectangle {
+	int L,W;
+	   int area=L*W;
+	   void Display()
+	   {
+		   System.out.println("Area of a Rectangle :"+area);  
+	   }
+
+}

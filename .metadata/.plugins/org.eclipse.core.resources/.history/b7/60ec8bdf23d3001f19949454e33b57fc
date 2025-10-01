@@ -1,0 +1,20 @@
+package calculation;
+import java.util.Scanner;
+
+public class Calculation {
+
+	public static void main(String[] args) {
+	   Scanner scanner = new Scanner(System.in);
+	  // Input for Circle
+       System.out.print("Enter the radius of the circle: ");
+       double radius = scanner.nextDouble();
+	  
+       Circle obj1=new Circle(radius);
+       Rectangle obj2 = new Rectangle();
+       Triangle obj3 = new Triangle();
+       obj1.Display();
+       obj2.Display();
+       obj3.Display();
+	}
+
+}
